@@ -1,0 +1,28 @@
+# Build & simulator artifacts
+SmartStreetLighting15/build/
+*.bin
+*.elf
+*.map
+
+# Internal working files
+_work/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Media besar — disimpan di YouTube/Drive, bukan di git
+*.mp4
+*.mov
+*.zip
+*.7z
+
+# Office temp / OS
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local editor
+.vscode/
+.idea/

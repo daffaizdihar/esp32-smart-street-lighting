@@ -1,0 +1,4 @@
+mode,durasi_mati_lampu_s,durasi_30_pct_lampu_s,durasi_60_pct_lampu_s,durasi_100_pct_lampu_s,energi_Wh,hemat_vs_konvensional_pct
+konvensional,20.000,0.000,0.000,100.000,1.111111,0.00
+adaptif,20.000,64.000,0.000,36.000,0.648889,41.60
+koordinasi,20.000,36.000,28.000,36.000,0.734444,33.90

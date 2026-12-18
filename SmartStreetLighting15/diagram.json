@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "author": "Kelompok 15",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 55, "left": -86, "attrs": {} },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldr", "top": -54, "left": -224, "attrs": { "lux": "500" } },
+    { "type": "wokwi-pir-motion-sensor", "id": "pirA", "top": -100, "left": 92, "attrs": { "delayTime": "2" } },
+    { "type": "wokwi-pir-motion-sensor", "id": "pirB", "top": 91, "left": 92, "attrs": { "delayTime": "2" } },
+    { "type": "wokwi-led", "id": "ledA", "top": 20, "left": 239, "attrs": { "color": "yellow", "label": "PJU A" } },
+    { "type": "wokwi-led", "id": "ledB", "top": 210, "left": 239, "attrs": { "color": "yellow", "label": "PJU B" } },
+    { "type": "wokwi-resistor", "id": "rA", "top": 79, "left": 184, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "rB", "top": 269, "left": 184, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "ldr:VCC", "esp:3V3", "red", [ "h16", "v-33" ] ],
+    [ "ldr:GND", "esp:GND.1", "black", [ "h24", "v-1" ] ],
+    [ "ldr:AO", "esp:D34", "green", [ "h9", "v3" ] ],
+    [ "pirA:VCC", "esp:VIN", "red", [ "v25", "h-81", "v253" ] ],
+    [ "pirA:GND", "esp:GND.2", "black", [ "v32", "h-63" ] ],
+    [ "pirA:OUT", "esp:D27", "blue", [ "v47", "h-96" ] ],
+    [ "pirB:VCC", "esp:VIN", "red", [ "v25", "h-81" ] ],
+    [ "pirB:GND", "esp:GND.2", "black", [ "v32", "h-63" ] ],
+    [ "pirB:OUT", "esp:D26", "purple", [ "v47", "h-98" ] ],
+    [ "esp:D25", "rA:1", "blue", [ "h27", "v-79" ] ],
+    [ "rA:2", "ledA:A", "blue", [ "h12", "v-18" ] ],
+    [ "ledA:C", "esp:GND.2", "black", [ "v24", "h-201" ] ],
+    [ "esp:D33", "rB:1", "purple", [ "h42", "v79" ] ],
+    [ "rB:2", "ledB:A", "purple", [ "h12", "v-18" ] ],
+    [ "ledB:C", "esp:GND.2", "black", [ "v24", "h-198" ] ]
+  ],
+  "serialMonitor": { "display": "always", "newline": "lf" }
+}
